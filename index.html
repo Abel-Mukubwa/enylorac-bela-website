@@ -38,13 +38,9 @@
       <div class="flex justify-between items-center h-20">
         <!-- Logo + Brand Name -->
         <a href="#home" class="flex items-center space-x-3.5 group">
-          <!-- Custom EB Geometric SVG Monogram -->
           <svg class="w-11 h-11 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://w3.org" aria-label="EB Logo">
-            <!-- E in Navy Blue -->
             <path d="M12 14H54V28H27V43H49V57H27V72H54V86H12V14Z" fill="#141E61"/>
-            <!-- B in Metallic Gold -->
             <path d="M58 14H76C86.5 14 93 19.5 93 28.5C93 35.5 89 40.5 83 42.5C90.5 44.5 95 50.5 95 59C95 69.5 87.5 76 76 76H58V62H74.5C79.5 62 82.5 59.5 82.5 55.5C82.5 51.5 79.5 49 74.5 49H58V37H73.5C78 37 80.5 34.8 80.5 31C80.5 27.2 78 25 73.5 25H58V14Z" fill="#C99E2C"/>
-            <!-- Geometric Accent Triangle -->
             <polygon points="44,68 58,48 58,68" fill="#141E61"/>
           </svg>
           <div>
@@ -144,7 +140,6 @@
           </div>
         </div>
 
-        
         <div class="lg:col-span-5">
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 shadow-sm">
             <div class="flex items-center space-x-3 mb-5">
@@ -181,32 +176,31 @@
   </section>
 
   <!-- Services Section -->
-  <section id="services" class="py-16 lg:py-24 bg-slate-50">
+  <section id="services" class="py-16 lg:py-24 bg-slate-50 border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-14">
-
-        What We Offer
+        <span class="text-xs font-bold uppercase tracking-widest text-brandGold">What We Offer</span>
 
 Internet-Enabled Solutions & Digital Services
 Purpose-built online tools and platforms engineered to simplify workflows, connect users, and deliver dependable digital services.
 Web & Cloud Service Platforms
 Interactive web portals and cloud-hosted service applications designed for instant access from any browser or connected device.
 Mobile-First Digital Tools
-Lightweight, offline-ready mobile applications that bring structured workflows, notifications, and online services directly to users' phones.
+Lightweight, responsive mobile applications that bring structured workflows, notifications, and online services directly to users' phones.
 Managed Online Support & Consulting
 End-to-end setup, digital onboarding, and ongoing technical operations to help organizations transition their services online smoothly.
 Governance & Operations
 
 Our Leadership Team
 Committed to transparent governance, dependable service delivery, and continuous innovation.
-ABEL MUKUBWA WAMALWA
-Chief Executive Officer (CEO)
-Co-Owner & Board Director providing strategic vision, product architecture, and long-term growth direction.
-Tel: +254717285762
+CK
+
 CAROLYNE NEKESA KHAKINA
-Managing Director
-Co-Owner & Board Director overseeing corporate governance, strategic partnerships, and executive oversight.
+Chief Executive Officer (CEO)
+Board Director providing executive leadership, strategic vision, corporate governance, and long-term growth direction.
 Tel: +254705702293
+JK
+
 JUSTUS WANJALA KHAMALA
 General Manager
 Board Director & Operations Lead managing day-to-day Kenyan operations, client support, and local compliance.
@@ -220,7 +214,7 @@ ebsl@gmail.com
 
 Phone Numbers (Kenya)
 Office / General: +254717285762
-Managing Director: +254705702293
+CEO Direct: +254705702293
 Postal Address
 P.O. Box 431 - 50204, Kenya
 Full Name *
@@ -242,7 +236,7 @@ const mobileMenu = document.getElementById('mobile-menu');
 menuBtn.addEventListener('click', () => {
 mobileMenu.classList.toggle('hidden');
 });
-// Contact form mailto handler (works on static hosting with zero backend required)
+// Contact form mailto handler
 document.getElementById('contact-form').addEventListener('submit', function(e) {
 e.preventDefault();
 const name = document.getElementById('name').value.trim();
