@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enylorac-bela Solutions Limited | Internet Services</title>
+  <meta name="description" content="Enylorac-bela Solutions Limited — Using Internet to Offer Services. Digital platforms, cloud solutions, and internet-enabled services based in Kenya." />
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandNavy: '#141E61',
+            brandNavyDark: '#0D1445',
+            brandGold: '#C99E2C',
+            brandGoldLight: '#E0B94B',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Top Accent Bar -->
+  <div class="h-1.5 bg-gradient-to-r from-brandNavy via-brandGold to-brandNavy"></div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo + Brand Name -->
+        <a href="#home" class="flex items-center space-x-3.5 group">
+          <!-- Custom EB Geometric SVG Monogram -->
+          <svg class="w-11 h-11 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://w3.org" aria-label="EB Logo">
+            <!-- E in Navy Blue -->
+            <path d="M12 14H54V28H27V43H49V57H27V72H54V86H12V14Z" fill="#141E61"/>
+            <!-- B in Metallic Gold -->
+            <path d="M58 14H76C86.5 14 93 19.5 93 28.5C93 35.5 89 40.5 83 42.5C90.5 44.5 95 50.5 95 59C95 69.5 87.5 76 76 76H58V62H74.5C79.5 62 82.5 59.5 82.5 55.5C82.5 51.5 79.5 49 74.5 49H58V37H73.5C78 37 80.5 34.8 80.5 31C80.5 27.2 78 25 73.5 25H58V14Z" fill="#C99E2C"/>
+            <!-- Geometric Accent Triangle -->
+            <polygon points="44,68 58,48 58,68" fill="#141E61"/>
+          </svg>
+          <div>
+            <span class="block text-base sm:text-lg font-extrabold tracking-tight text-brandNavy leading-tight">
+              ENYLORAC-BELA
+            </span>
+            <span class="block text-xs font-bold tracking-widest text-brandGold uppercase">
+              Solutions Limited
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-700">
+          <a href="#about" class="hover:text-brandNavy transition">About Us</a>
+          <a href="#services" class="hover:text-brandNavy transition">Internet Services</a>
+          <a href="#leadership" class="hover:text-brandNavy transition">Leadership</a>
+          <a href="#contact" class="px-5 py-2.5 rounded-lg bg-brandNavy text-white hover:bg-brandNavyDark transition shadow-sm">
+            Contact Us
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-brandNavy hover:bg-slate-100" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2">
+      <a href="#about" class="block px-3 py-2 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-50">About Us</a>
+      <a href="#services" class="block px-3 py-2 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-50">Internet Services</a>
+      <a href="#leadership" class="block px-3 py-2 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-50">Leadership</a>
+      <a href="#contact" class="block px-3 py-2 rounded-md text-sm font-semibold bg-brandNavy text-white text-center">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-brandNavy text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#C99E2C_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-brandGold/40 text-brandGoldLight text-xs font-semibold uppercase tracking-wider mb-6">
+          <span class="w-2 h-2 rounded-full bg-brandGold"></span>
+          <span>Kenya Registered Digital Enterprise</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+          Internet Services — <span class="text-brandGoldLight">Using Internet to Offer Services</span>
+        </h1>
+        <p class="text-base sm:text-lg text-slate-200 leading-relaxed mb-8">
+          Enylorac-bela Solutions Limited delivers reliable, scalable internet-powered platforms, digital software solutions, and online service delivery for businesses, institutions, and everyday users.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#services" class="px-6 py-3.5 rounded-lg bg-brandGold text-brandNavyDark font-bold text-sm text-center hover:bg-brandGoldLight transition shadow-md">
+            Explore Our Services
+          </a>
+          <a href="#contact" class="px-6 py-3.5 rounded-lg bg-white/10 border border-white/25 text-white font-semibold text-sm text-center hover:bg-white/20 transition">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="h-1.5 bg-brandGold"></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 lg:py-24 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <span class="text-xs font-bold uppercase tracking-widest text-brandGold">Who We Are</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-brandNavy">
+            Bridging Everyday Needs Through Modern Internet Technology
+          </h2>
+          <p class="mt-4 text-slate-600 leading-relaxed">
+            <strong>Enylorac-bela Solutions Limited</strong> is a Kenyan private limited company built on a straightforward mission: using the internet to deliver fast, accessible, and practical services.
+          </p>
+          <p class="mt-4 text-slate-600 leading-relaxed">
+            From cloud-connected web and mobile applications to automated digital tools and remote service platforms, we help individuals and organizations operate efficiently across Kenya and beyond.
+          </p>
+          <div class="mt-8 grid sm:grid-cols-3 gap-4 pt-6 border-t border-slate-100">
+            <div>
+              <p class="text-xl font-extrabold text-brandNavy">100%</p>
+              <p class="text-xs text-slate-500 mt-0.5">Cloud & Web Delivered</p>
+            </div>
+            <div>
+              <p class="text-xl font-extrabold text-brandNavy">24/7</p>
+              <p class="text-xs text-slate-500 mt-0.5">Online Service Availability</p>
+            </div>
+            <div>
+              <p class="text-xl font-extrabold text-brandNavy">Kenya</p>
+              <p class="text-xs text-slate-500 mt-0.5">Headquartered & Operated</p>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="lg:col-span-5">
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 shadow-sm">
+            <div class="flex items-center space-x-3 mb-5">
+              <div class="w-10 h-10 rounded-lg bg-brandNavy text-brandGoldLight flex items-center justify-center font-extrabold text-lg">
+                EB
+              </div>
+              <div>
+                <h3 class="font-bold text-brandNavy text-sm">Corporate Profile</h3>
+                <p class="text-xs text-slate-500">Official Business Summary</p>
+              </div>
+            </div>
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li class="flex justify-between py-2 border-b border-slate-200/70">
+                <span class="text-slate-500">Company Name</span>
+                <span class="font-semibold text-brandNavy text-right">Enylorac-bela Solutions Limited</span>
+              </li>
+              <li class="flex justify-between py-2 border-b border-slate-200/70">
+                <span class="text-slate-500">Core Sector</span>
+                <span class="font-semibold text-slate-800 text-right">Internet Services</span>
+              </li>
+              <li class="flex justify-between py-2 border-b border-slate-200/70">
+                <span class="text-slate-500">Postal Address</span>
+                <span class="font-semibold text-slate-800 text-right">P.O. Box 431 - 50204, Kenya</span>
+              </li>
+              <li class="flex justify-between py-2">
+                <span class="text-slate-500">Official Email</span>
+                <span class="font-semibold text-brandNavy text-right">ebsl@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-16 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+
+        What We Offer
+
+Internet-Enabled Solutions & Digital Services
+Purpose-built online tools and platforms engineered to simplify workflows, connect users, and deliver dependable digital services.
+Web & Cloud Service Platforms
+Interactive web portals and cloud-hosted service applications designed for instant access from any browser or connected device.
+Mobile-First Digital Tools
+Lightweight, offline-ready mobile applications that bring structured workflows, notifications, and online services directly to users' phones.
+Managed Online Support & Consulting
+End-to-end setup, digital onboarding, and ongoing technical operations to help organizations transition their services online smoothly.
+Governance & Operations
+
+Our Leadership Team
+Committed to transparent governance, dependable service delivery, and continuous innovation.
+ABEL MUKUBWA WAMALWA
+Chief Executive Officer (CEO)
+Co-Owner & Board Director providing strategic vision, product architecture, and long-term growth direction.
+Tel: +254717285762
+CAROLYNE NEKESA KHAKINA
+Managing Director
+Co-Owner & Board Director overseeing corporate governance, strategic partnerships, and executive oversight.
+Tel: +254705702293
+JUSTUS WANJALA KHAMALA
+General Manager
+Board Director & Operations Lead managing day-to-day Kenyan operations, client support, and local compliance.
+Tel: +254717285762
+Contact Us
+
+Start a Conversation
+Have a question about our internet services or want to partner with Enylorac-bela Solutions Limited? Reach out directly using the details below or send us a message.
+Email Address
+ebsl@gmail.com
+
+Phone Numbers (Kenya)
+Office / General: +254717285762
+Managing Director: +254705702293
+Postal Address
+P.O. Box 431 - 50204, Kenya
+Full Name *
+Email Address *
+Service Inquiry *
+Message *
+Send Message via Email
+Opening your email client addressed to ebsl@gmail.com...
+ENYLORAC-BELA SOLUTIONS LIMITED
+Internet Services — Using Internet to Offer Services
+P.O. Box 431 - 50204, Kenya  |  Email: ebsl@gmail.com
+Tel: +254717285762  |  +254705702293
+©  Enylorac-bela Solutions Limited. All rights reserved.
+// Set current copyright year
+document.getElementById('year').textContent = new Date().getFullYear();
+// Mobile menu toggle
+const menuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+menuBtn.addEventListener('click', () => {
+mobileMenu.classList.toggle('hidden');
+});
+// Contact form mailto handler (works on static hosting with zero backend required)
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+e.preventDefault();
+const name = document.getElementById('name').value.trim();
+const email = document.getElementById('email').value.trim();
+const subject = document.getElementById('subject').value.trim();
+const message = document.getElementById('message').value.trim();
+const body = Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0A${encodeURIComponent(message)};
+window.location.href = mailto:ebsl@https://gmail.com{encodeURIComponent(subject)}&body=${body};
+document.getElementById('form-status').classList.remove('hidden');
+});
